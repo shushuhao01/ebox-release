@@ -132,6 +132,11 @@ if ($existing) {
 Write-Host "==> 4/4 创建 Release 并上传产物" -ForegroundColor Cyan
 if ($DryRun) {
     Write-Host "[DryRun] 将发布 $Tag 到 $Repo（$channelName），资产 $($exeInfo.Name) -> $assetName，$lineCount 行日志" -ForegroundColor Yellow
+    if ($Game) {
+        $dryProfileDir = Join-Path $Root "bin\Game\x64\game-profiles"
+        $dryProfileNote = if (Test-Path $dryProfileDir) { "附带 game-profiles.zip" } else { "未找到 game-profiles，跳过" }
+        Write-Host "[DryRun] 游戏版 profile 包：$dryProfileNote" -ForegroundColor Yellow
+    }
     Write-Host "[DryRun] 未做任何修改" -ForegroundColor Yellow
     exit 0
 }
@@ -154,6 +159,28 @@ try {
     Write-Host "    资产已上传：$($asset.name) $($asset.size) 字节" -ForegroundColor DarkGray
 } catch {
     Fail "资产上传失败：$($_.Exception.Message)（Release 已创建，可在网页补传 $assetName）"
+}
+
+# 游戏版附带客户端适配 profile 包（正式版不涉及）：把 bin\Game\x64\game-profiles\*.ini 打成 zip 一并上传。
+# 客户端解压到 eBoxGame.exe 同目录即可生效，无需重新编译；失败不阻断 exe 发布。
+if ($Game) {
+    $profileDir = Join-Path $Root "bin\Game\x64\game-profiles"
+    if (Test-Path $profileDir) {
+        $profileZip = Join-Path $env:TEMP ("ebox-game-profiles-{0}.zip" -f $Tag)
+        if (Test-Path $profileZip) { Remove-Item $profileZip -Force }
+        Compress-Archive -Path (Join-Path $profileDir '*') -DestinationPath $profileZip -Force
+        try {
+            $profileAsset = Invoke-RestMethod -Uri "https://uploads.github.com/repos/$Repo/releases/$($release.id)/assets?name=game-profiles.zip" `
+                -Method Post -Headers $Headers -InFile $profileZip -ContentType 'application/zip'
+            Write-Host "    profile 包已上传：$($profileAsset.name) $($profileAsset.size) 字节" -ForegroundColor DarkGray
+        } catch {
+            Write-Host "[警告] profile 包上传失败：$($_.Exception.Message)（Release 已创建，可在网页补传 game-profiles.zip）" -ForegroundColor Yellow
+        } finally {
+            Remove-Item $profileZip -Force -ErrorAction SilentlyContinue
+        }
+    } else {
+        Write-Host "[警告] 未找到 $profileDir，跳过 profile 包上传（请先构建游戏版）" -ForegroundColor Yellow
+    }
 }
 
 Write-Host ""
