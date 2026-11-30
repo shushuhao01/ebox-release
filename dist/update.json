@@ -1,22 +1,23 @@
 {
-    "latestVersion": "v4.2.0",
-    "latestVersionCode": 40200,
-    "releaseDate": "2026/11/28",
+    "latestVersion": "v4.2.1",
+    "latestVersionCode": 40201,
+    "releaseDate": "2026/11/30",
     "downloadUrl": "https://abc222.cn/download/eBox.exe",
-    "downloadSha256": "540db07b7f86f20188b2563b446707eae831c5c4d409907c5e037fcd8bcac05c",
-    "downloadSize": 5897216,
+    "downloadSha256": "5bc63fb5be5945f3027d25f630914f93050a9fcfafaa93b22a74a2ecb25a81dc",
+    "downloadSize": 5895680,
     "changelog": [
-        "v4.2.0 更新内容",
-        "1. 修复剪映等\"启动器型\"应用无法多开：第二个环境不再被同一实例抢占，可同时打开多个窗口",
-        "2. 修复环境一直显示\"首次初始化中\"：环境长时间没有进程时自动结束初始化",
-        "3. 多开稳定性提升：加强子进程注入与进程列表隔离，避免多开实例互相结束",
-        "4. 启动提示：检测到程序使用本机固定端口中转时，提示改用虚拟机后端以获得完整多开",
-        "5. 版本号更新至 v4.2.0（2026-11-28）"
+        "v4.2.1 更新内容",
+        "1. 账号版本隔离：正式版账号仅能在正式版客户端登录；用游戏版账号登录会提示“该账号为游戏版账号，请在游戏版客户端登录”，未安装可前往官网下载。",
+        "2. 激活校验版本：正式版客户端不再接受游戏版卡密，误用时会提示请到对应客户端激活。",
+        "3. 轻量隔离体验优化：补充支持范围说明；游戏秒退时引导一键切换正式模式重试，不再直接拦截。",
+        "4. 环境信息面板完善：集中展示环境系统与硬件信息，便于排查兼容问题。",
+        "5. 多开注入稳定性提升。",
+        "6. 版本号更新至 v4.2.1（2026-11-30）。"
     ],
     "minSkipVersionCode": 0,
     "forceUpdate": false,
     "downloadUrls": [
         "https://abc222.cn/download/eBox.exe",
-        "https://github.com/shushuhao01/ebox-release/releases/download/v4.2.0/eBox.exe"
+        "https://github.com/shushuhao01/ebox-release/releases/download/v4.2.1/eBox.exe"
     ]
 }
