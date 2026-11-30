@@ -1,19 +1,21 @@
 {
-    "latestVersion": "v5.1.2",
-    "latestVersionCode": 50102,
-    "releaseDate": "2026/11/29",
+    "latestVersion": "v5.2.0",
+    "latestVersionCode": 50200,
+    "releaseDate": "2026/11/30",
     "downloadUrl": "https://abc222.cn/download/eBoxGame.exe",
     "downloadUrls": [
         "https://abc222.cn/download/eBoxGame.exe",
-        "https://github.com/shushuhao01/ebox-release/releases/download/v5.1.2/eBoxGame.exe"
+        "https://github.com/shushuhao01/ebox-release/releases/download/v5.2.0/eBoxGame.exe"
     ],
-    "downloadSha256": "8765df5736284690f9d3adb1fabaeef1459589a5ee5fdd7a94519901077173fe",
-    "downloadSize": 6470656,
+    "downloadSha256": "fb6e9ffce474580ea93ef0bff6d567ed87832a8fe79cd4f023eb17c9c3a69e36",
+    "downloadSize": 6711808,
     "changelog": [
-        "【v5.1.2】游戏版",
-        "1. 修复正式模式启动应用（如豆包）后没有隔离多开、直接运行成电脑原生实例的问题。",
-        "2. 补全进程创建拦截：通过 cmd 启动器（cmd.exe /c start）拉起的子进程同样会被注入隔离。",
-        "3. 正式模式下子进程改为启动瞬间同步注入，父进程（cmd）退出也不会丢失注入；加壳客户端保持原有兼容方式。",
-        "4. 修复启动后环境卡片一直显示「正在启动，请稍候…」或「首次初始化」不恢复的问题，启动完成即正常显示在线。"
+        "【v5.2.0】游戏版",
+        "1. 新增「客户端适配（profile）」：按 SHA-256 / 进程名 / 目录特征 / PE 特征自动识别游戏客户端，只注入该游戏必需的能力，兼容性更好。",
+        "2. 环境详情新增适配状态：显示 profile、匹配级别、当前能力位，支持一键自检与导出适配包；game-profiles.zip 随包发布，解压到 eBoxGame.exe 同目录即可生效，无需重装。",
+        "3. 内置「至尊沉默」适配：云防御盾裸启动、子进程窗口枚举隔离，解决第 3 个实例提示“游戏开启数量已达到上限”。",
+        "4. 账号版本隔离：游戏版账号仅能在游戏版客户端登录；用正式版账号登录会提示“该账号为正式版账号，请在正式版客户端登录”，未安装可前往官网下载。",
+        "5. 多开注入与指纹隔离稳定性提升。",
+        "6. 版本号更新至 v5.2.0（2026-11-30）。"
     ]
 }
