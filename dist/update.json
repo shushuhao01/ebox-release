@@ -1,16 +1,16 @@
 {
     "latestVersion": "v4.2.2",
     "latestVersionCode": 40202,
-    "releaseDate": "2026/12/2",
+    "releaseDate": "2026/12/3",
     "downloadUrl": "https://abc222.cn/download/eBox.exe",
-    "downloadSha256": "8361539ea3c286ffc67bb8e7457fcd155547c756ff2dd8e7062b063d755b551a",
-    "downloadSize": 5977088,
+    "downloadSha256": "a79c6cb5adea9cfd000a4d6e4aa91147e0b4f9e31d78e1adcb3c9eef275d1a35",
+    "downloadSize": 6443008,
     "changelog": [
-        "修复拼多多商家工作台多开与登录后灰屏问题",
-        "支持拼多多商家工作台同时运行多个窗口，第二、第三个实例不再启动即退出",
-        "修复多开窗口登录后内容区灰屏、提示异常的问题，页面数据可正常加载",
-        "修复浏览器内核应用沙箱子进程反复重启导致的页面加载失败",
-        "本次修复对使用 Chromium/CEF 内核的同类应用同样生效"
+        "修复抖店工作台、千牛等 32 位启动器应用多开秒退问题",
+        "修复抖店工作台启动后秒退、环境内进程全部退出并显示离线的问题",
+        "支持 32 位启动器拉起 64 位主程序的跨位数注入，主程序及其 Electron 子进程可正常接入环境",
+        "同步修复千牛等多开时第二个实例启动即退出的问题",
+        "保留拼多多商家工作台多开与登录后灰屏问题的修复"
     ],
     "minSkipVersionCode": 0,
     "forceUpdate": false,
