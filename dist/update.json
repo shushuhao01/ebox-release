@@ -3,10 +3,11 @@
     "latestVersionCode": 40202,
     "releaseDate": "2026/12/3",
     "downloadUrl": "https://abc222.cn/download/eBox.exe",
-    "downloadSha256": "81ff1a285e3d628dbd07c3766e7568466263260a9daffb28ab653dbaab0e5372",
-    "downloadSize": 6444544,
+    "downloadSha256": "b46dcd14eaa9d6510bab8597c4e649cf863167e24d0c46c3be176a2b7f804d5e",
+    "downloadSize": 6446080,
     "changelog": [
         "修复 Win7 系统无法启动应用的问题：Win7 没有 kernelbase.dll，注入后目标进程会被立即终止，现已改用 kernel32 完成挂钩，企业微信等应用可正常启动",
+        "修复企业微信每次启动环境都弹 WerFault「应用程序错误」的问题：不再注入其 64 位崩溃收集器 crashpad_handler.exe，弹窗不再出现，登录与多开不受影响",
         "修复抖店工作台、千牛等 32 位启动器应用多开秒退问题",
         "修复抖店工作台启动后秒退、环境内进程全部退出并显示离线的问题",
         "支持 32 位启动器拉起 64 位主程序的跨位数注入，主程序及其 Electron 子进程可正常接入环境",
