@@ -1,23 +1,19 @@
 {
-    "latestVersion": "v4.2.2",
-    "latestVersionCode": 40202,
-    "releaseDate": "2026/12/3",
+    "latestVersion": "v4.2.3",
+    "latestVersionCode": 40203,
+    "releaseDate": "2026/12/4",
     "downloadUrl": "https://abc222.cn/download/eBox.exe",
-    "downloadSha256": "b46dcd14eaa9d6510bab8597c4e649cf863167e24d0c46c3be176a2b7f804d5e",
-    "downloadSize": 6446080,
+    "downloadSha256": "74c6da45637989c98caf05d4234f28f8aa151178b496c9a62046340ca689c02e",
+    "downloadSize": 6447104,
     "changelog": [
-        "修复 Win7 系统无法启动应用的问题：Win7 没有 kernelbase.dll，注入后目标进程会被立即终止，现已改用 kernel32 完成挂钩，企业微信等应用可正常启动",
-        "修复企业微信每次启动环境都弹 WerFault「应用程序错误」的问题：不再注入其 64 位崩溃收集器 crashpad_handler.exe，弹窗不再出现，登录与多开不受影响",
-        "修复抖店工作台、千牛等 32 位启动器应用多开秒退问题",
-        "修复抖店工作台启动后秒退、环境内进程全部退出并显示离线的问题",
-        "支持 32 位启动器拉起 64 位主程序的跨位数注入，主程序及其 Electron 子进程可正常接入环境",
-        "同步修复千牛等多开时第二个实例启动即退出的问题",
-        "保留拼多多商家工作台多开与登录后灰屏问题的修复"
+        "修复部分用户多开企业微信时 WXWorkWeb.exe 崩溃的问题（错误代码 0xC0000005）",
+        "修复注入模块网络钩子守护逻辑在特殊内存布局下跳转到无效地址的问题",
+        "优化钩子恢复逻辑，32 位 / 64 位系统均适用"
     ],
     "minSkipVersionCode": 0,
     "forceUpdate": false,
     "downloadUrls": [
         "https://abc222.cn/download/eBox.exe",
-        "https://github.com/shushuhao01/ebox-release/releases/download/v4.2.2/eBox.exe"
+        "https://github.com/shushuhao01/ebox-release/releases/download/v4.2.3/eBox.exe"
     ]
 }
