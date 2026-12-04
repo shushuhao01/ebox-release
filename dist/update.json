@@ -3,12 +3,13 @@
     "latestVersionCode": 40203,
     "releaseDate": "2026/12/4",
     "downloadUrl": "https://abc222.cn/download/eBox.exe",
-    "downloadSha256": "74c6da45637989c98caf05d4234f28f8aa151178b496c9a62046340ca689c02e",
+    "downloadSha256": "e1e851a9fab6d1fd465d038d085f3e919e706e6581e728588966d714ef79043a",
     "downloadSize": 6447104,
     "changelog": [
         "修复部分用户多开企业微信时 WXWorkWeb.exe 崩溃的问题（错误代码 0xC0000005）",
         "修复注入模块网络钩子守护逻辑在特殊内存布局下跳转到无效地址的问题",
-        "优化钩子恢复逻辑，32 位 / 64 位系统均适用"
+        "优化钩子恢复逻辑，32 位 / 64 位系统均适用",
+        "修复多开企业微信时 WXWorkWeb 崩溃：AFD 钩子重挂只写 5 字节 E9，避免覆盖 Detours 跳板返回点（0xC000001D）"
     ],
     "minSkipVersionCode": 0,
     "forceUpdate": false,
