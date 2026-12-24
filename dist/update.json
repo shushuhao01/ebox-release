@@ -1,20 +1,23 @@
 {
-    "latestVersion": "v4.2.3",
-    "latestVersionCode": 40203,
-    "releaseDate": "2026/12/4",
+    "latestVersion": "v4.2.4",
+    "latestVersionCode": 40204,
+    "releaseDate": "2026/12/24",
     "downloadUrl": "https://abc222.cn/download/eBox.exe",
-    "downloadSha256": "e1e851a9fab6d1fd465d038d085f3e919e706e6581e728588966d714ef79043a",
-    "downloadSize": 6447104,
+    "downloadSha256": "e5ea049bc6b54709006a06ad709c8f3e9c7544bf98d432d376cfd0b92727aa7e",
+    "downloadSize": 6673920,
     "changelog": [
-        "修复部分用户多开企业微信时 WXWorkWeb.exe 崩溃的问题（错误代码 0xC0000005）",
-        "修复注入模块网络钩子守护逻辑在特殊内存布局下跳转到无效地址的问题",
-        "优化钩子恢复逻辑，32 位 / 64 位系统均适用",
-        "修复多开企业微信时 WXWorkWeb 崩溃：AFD 钩子重挂只写 5 字节 E9，避免覆盖 Detours 跳板返回点（0xC000001D）"
+        "左侧环境区新增搜索框：可按环境名称、应用名称快速过滤，输入即刷新，点右侧 × 一键清空恢复完整列表",
+        "环境区域右侧新增低调常显滚动条：支持拖动滑块和点击轨道快速上下定位",
+        "修复 Win7 等部分用户新建/多开环境报“RegCreateKeyExW failed, error code:5”的问题：环境清单无法写入时自动迁移到用户注册表存储，已有环境不丢失；错误提示改为中文引导",
+        "提升环境启动/退出稳定性：修复退出进程偶发卡死、环境状态异常、重复启动等问题，优化应用启动与恢复流程",
+        "“选择程序”窗口支持解析 .lnk 快捷方式，扩展应用扫描范围并提升容错，避免程序列表空白或漏扫",
+        "网络/独立 IP 体验优化：修复 IP 选择器卡顿、支持本机 IP 池资源接入代理配置",
+        "设置→检查与修复增加环境清单可写性提示；修复错误弹窗停留时误生成“卡死转储”的问题"
     ],
     "minSkipVersionCode": 0,
     "forceUpdate": false,
     "downloadUrls": [
         "https://abc222.cn/download/eBox.exe",
-        "https://github.com/shushuhao01/ebox-release/releases/download/v4.2.3/eBox.exe"
+        "https://github.com/shushuhao01/ebox-release/releases/download/v4.2.4/eBox.exe"
     ]
 }
