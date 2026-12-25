@@ -1,21 +1,21 @@
 {
-    "latestVersion": "v5.2.0",
-    "latestVersionCode": 50200,
-    "releaseDate": "2026/11/30",
+    "latestVersion": "v5.2.1",
+    "latestVersionCode": 50201,
+    "releaseDate": "2026/12/25",
     "downloadUrl": "https://abc222.cn/download/eBoxGame.exe",
     "downloadUrls": [
         "https://abc222.cn/download/eBoxGame.exe",
-        "https://github.com/shushuhao01/ebox-release/releases/download/v5.2.0/eBoxGame.exe"
+        "https://github.com/shushuhao01/ebox-release/releases/download/v5.2.1/eBoxGame.exe"
     ],
-    "downloadSha256": "fb6e9ffce474580ea93ef0bff6d567ed87832a8fe79cd4f023eb17c9c3a69e36",
-    "downloadSize": 6711808,
+    "downloadSha256": "ac2f92f3d3f4ae93e753e73ec1efc090fd042535d92a0408d4e55a080a9e7906",
+    "downloadSize": 8526848,
     "changelog": [
-        "【v5.2.0】游戏版",
-        "1. 新增「客户端适配（profile）」：按 SHA-256 / 进程名 / 目录特征 / PE 特征自动识别游戏客户端，只注入该游戏必需的能力，兼容性更好。",
-        "2. 环境详情新增适配状态：显示 profile、匹配级别、当前能力位，支持一键自检与导出适配包；game-profiles.zip 随包发布，解压到 eBoxGame.exe 同目录即可生效，无需重装。",
-        "3. 内置「至尊沉默」适配：云防御盾裸启动、子进程窗口枚举隔离，解决第 3 个实例提示“游戏开启数量已达到上限”。",
-        "4. 账号版本隔离：游戏版账号仅能在游戏版客户端登录；用正式版账号登录会提示“该账号为正式版账号，请在正式版客户端登录”，未安装可前往官网下载。",
-        "5. 多开注入与指纹隔离稳定性提升。",
-        "6. 版本号更新至 v5.2.0（2026-11-30）。"
+        "【v5.2.1】游戏版",
+        "1. 新增「54A游戏 / 176十五职业」适配：支持 Exui/MiniBlink 盒装登录器 + VMP 客户端多环境启动，修复第二环境一直“正在校验文件”及第三个角色提示“每台机器最多允许登录2个角色”的问题，实测 3 环境 4 角色同时在线。",
+        "2. 增强零注入客户端机器码隔离：新增本地用户 SID（GetTokenInformation）按环境派生、网卡查询全量改写能力位 child_adapter_forge_all，并新增 box-configbox 通用盒家族 profile，兼容 Exui/MiniBlink 盒装游戏。",
+        "3. 优化多开性能与稳定性：depth2 SMBIOS 文本兜底扫描收敛到启动期前 6 次，探针补装 60 秒后降频，降低隐藏登录器后台 CPU 占用，缓解多开后进图卡顿。",
+        "4. 已适配/支持的游戏：至尊联盟 D8、霸王斩龙、匠心复古、996 传奇盒子、久传世（9CS 传世盒子）、十四战神[微端]、梦回复古-传奇、城聚传奇、54A游戏 / 176十五职业 等。",
+        "5. 同步更新内置游戏 profile：54a-youxi、box-configbox、chengju-chuanqi、laopengyou 等，game-profiles.zip 随包发布，解压到 eBoxGame.exe 同目录即可生效。",
+        "6. 版本号更新至 v5.2.1（2026-12-25）。"
     ]
 }
